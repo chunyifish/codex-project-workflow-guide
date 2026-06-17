@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Codex 專案初始化、開工、收工教學</title>
+  <meta name="description" content="用三份核心文件與三個固定動作，學會 Codex 專案初始化、開工讀進度與收工交接。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="回到頁首">
+      <span class="brand-mark">SOIL</span>
+      <span>Codex 專案工作流</span>
+    </a>
+    <nav class="top-nav" aria-label="主要導覽">
+      <a href="#init">初始化</a>
+      <a href="#start">開工</a>
+      <a href="#close">收工</a>
+      <a href="#templates">模板</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <img src="assets/codex-project-workflow-hero.webp" alt="教師桌面上有筆電、資料夾與簡報規劃稿的教學工作情境">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">給第一次使用 Codex 管理專案的人</p>
+        <h1 id="hero-title">從初始化到收工，讓 agent 每次都接得上</h1>
+        <p class="hero-copy">用三份核心文件、三個固定動作，把專案狀態留在資料夾裡。下一次開工時，Codex 不必猜，就能知道目前做到哪裡。</p>
+        <div class="hero-actions" aria-label="快速前往">
+          <a class="primary-action" href="#workflow">看三階段流程</a>
+          <a class="secondary-action" href="#templates">複製提示語</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-section" id="workflow" aria-labelledby="workflow-title">
+      <div class="section-heading">
+        <p class="eyebrow">核心觀念</p>
+        <h2 id="workflow-title">把進度寫在專案裡，而不是只留在對話裡</h2>
+      </div>
+      <div class="audience-strip" aria-label="課程適用對象與學習成果">
+        <article>
+          <h3>適合誰</h3>
+          <p>適合剛開始用 Codex 做專案、教材、簡報、網站或資料整理的人。</p>
+        </article>
+        <article>
+          <h3>完成後你會得到什麼</h3>
+          <p>一套可重複使用的專案交接流程，讓 agent 每次開工都能先讀懂進度。</p>
+        </article>
+      </div>
+      <div class="principle-grid">
+        <article class="principle">
+          <span class="number">01</span>
+          <h3>README.md</h3>
+          <p>說明專案是什麼、資料夾怎麼用、成果要放哪裡。</p>
+        </article>
+        <article class="principle">
+          <span class="number">02</span>
+          <h3>AGENTS.md</h3>
+          <p>寫給 agent 的工作規則，避免每次開工都重新解釋。</p>
+        </article>
+        <article class="principle">
+          <span class="number">03</span>
+          <h3>PROGRESS.md</h3>
+          <p>記錄目前狀態、已完成、進行中、下一步與重要決策。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="timeline-section" aria-label="三階段教學流程">
+      <div class="phase" id="init">
+        <div class="phase-label">
+          <span>階段 1</span>
+          <h2>專案初始化</h2>
+        </div>
+        <div class="phase-body">
+          <p>目標是讓資料夾一開始就有清楚骨架。初始化不是把所有事情做完，而是先建立「之後能被理解」的專案環境。</p>
+          <div class="checklist">
+            <label><input type="checkbox"> 建立 Git 專案，讓重要版本可以被記錄</label>
+            <label><input type="checkbox"> 建立 `README.md`，說明專案用途</label>
+            <label><input type="checkbox"> 建立 `AGENTS.md`，寫下 agent 工作規則</label>
+            <label><input type="checkbox"> 建立 `TODO.md` 與 `PROGRESS.md`，保存進度</label>
+            <label><input type="checkbox"> 建立 `materials/`、`assets/`、`outputs/` 等資料夾</label>
+          </div>
+          <div class="callout">
+            <strong>可對 Codex 說：</strong>
+            <p>「請幫我初始化一個教學簡報專案，建立 README、AGENTS、TODO、PROGRESS，以及 materials、assets、outputs 資料夾。」</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="phase" id="start">
+        <div class="phase-label">
+          <span>階段 2</span>
+          <h2>開工</h2>
+        </div>
+        <div class="phase-body">
+          <p>開工的重點是先讀上下文，再開始做事。這一步可以避免 agent 忽略前一次的決策，或重複做已經完成的工作。</p>
+          <div class="read-order" aria-label="建議閱讀順序">
+            <div>README.md</div>
+            <div>AGENTS.md</div>
+            <div>PROGRESS.md</div>
+            <div>TODO.md</div>
+            <div>相關教材或規劃檔</div>
+          </div>
+          <div class="callout">
+            <strong>可對 Codex 說：</strong>
+            <p>「請先閱讀 README、AGENTS、PROGRESS、TODO，整理目前專案狀態，然後建議今天第一個工作。」</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="phase" id="close">
+        <div class="phase-label">
+          <span>階段 3</span>
+          <h2>收工</h2>
+        </div>
+        <div class="phase-body">
+          <p>收工不是結束對話而已，而是把這一輪成果寫回專案。下次開工時，agent 才能從檔案接續，而不是從記憶猜測。</p>
+          <div class="summary-layout">
+            <article>
+              <h3>更新 TODO.md</h3>
+              <p>勾選已完成工作，加入下一步任務。</p>
+            </article>
+            <article>
+              <h3>更新 PROGRESS.md</h3>
+              <p>留下目前狀態、決策、阻塞點與下次建議。</p>
+            </article>
+            <article>
+              <h3>建立 Git 提交</h3>
+              <p>在成果穩定時，替專案拍下一張版本快照。</p>
+            </article>
+          </div>
+          <div class="callout">
+            <strong>可對 Codex 說：</strong>
+            <p>「請幫我收工：更新 TODO 和 PROGRESS，整理這輪完成事項、下一步、重要決策，並顯示目前 Git 狀態。」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section file-map" aria-labelledby="file-map-title">
+      <div class="section-heading">
+        <p class="eyebrow">檔案分工</p>
+        <h2 id="file-map-title">每個文件負責一件事</h2>
+      </div>
+      <div class="file-table" role="table" aria-label="專案文件用途">
+        <div role="row" class="table-head">
+          <span role="columnheader">檔案</span>
+          <span role="columnheader">用途</span>
+          <span role="columnheader">更新時機</span>
+        </div>
+        <div role="row">
+          <span role="cell">README.md</span>
+          <span role="cell">專案入口說明</span>
+          <span role="cell">專案定位改變時</span>
+        </div>
+        <div role="row">
+          <span role="cell">AGENTS.md</span>
+          <span role="cell">agent 工作規則</span>
+          <span role="cell">流程或限制改變時</span>
+        </div>
+        <div role="row">
+          <span role="cell">TODO.md</span>
+          <span role="cell">任務清單</span>
+          <span role="cell">每次開工與收工</span>
+        </div>
+        <div role="row">
+          <span role="cell">PROGRESS.md</span>
+          <span role="cell">交接紀錄</span>
+          <span role="cell">每次收工</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section templates-section" id="templates" aria-labelledby="templates-title">
+      <div class="section-heading">
+        <p class="eyebrow">可直接使用</p>
+        <h2 id="templates-title">三個常用提示語</h2>
+      </div>
+      <div class="template-grid">
+        <article class="template-card">
+          <div class="template-top">
+            <h3>初始化</h3>
+            <button class="copy-button" data-copy="請幫我初始化一個 Codex 專案。建立 README.md、AGENTS.md、TODO.md、PROGRESS.md，並依照專案用途建立 materials、assets、outputs 資料夾。">複製</button>
+          </div>
+          <p>請幫我初始化一個 Codex 專案。建立 README.md、AGENTS.md、TODO.md、PROGRESS.md，並依照專案用途建立 materials、assets、outputs 資料夾。</p>
+        </article>
+
+        <article class="template-card">
+          <div class="template-top">
+            <h3>開工</h3>
+            <button class="copy-button" data-copy="請先閱讀 README.md、AGENTS.md、PROGRESS.md、TODO.md，整理目前專案狀態，指出已完成、進行中、下一步，然後建議今天最適合做的第一件事。">複製</button>
+          </div>
+          <p>請先閱讀 README.md、AGENTS.md、PROGRESS.md、TODO.md，整理目前專案狀態，指出已完成、進行中、下一步，然後建議今天最適合做的第一件事。</p>
+        </article>
+
+        <article class="template-card">
+          <div class="template-top">
+            <h3>收工</h3>
+            <button class="copy-button" data-copy="請幫我收工。更新 TODO.md 與 PROGRESS.md，記錄本輪完成事項、重要決策、尚未完成的工作、下次開工建議，並顯示目前 Git 狀態。">複製</button>
+          </div>
+          <p>請幫我收工。更新 TODO.md 與 PROGRESS.md，記錄本輪完成事項、重要決策、尚未完成的工作、下次開工建議，並顯示目前 Git 狀態。</p>
+        </article>
+      </div>
+      <p class="copy-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>建議流程：先初始化，開工先讀檔，收工寫回進度。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
